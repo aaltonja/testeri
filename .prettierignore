@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.js
+eslint.config.mjs
+users.json
+tasks.json
+teht„v„nanto.md

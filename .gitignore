@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Generated JavaScript files
+*.js
+*.js.map
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
